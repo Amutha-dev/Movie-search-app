@@ -1,0 +1,93 @@
+
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #111, #333);
+    padding: 20px;
+}
+
+
+.container{
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    color: white;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+
+h2{
+    color: hsl(0, 90%, 45%);
+    font-weight: bolder;
+    margin-bottom: 15px;
+}
+
+
+#movieName{
+    background-color: white;
+    color: #333;
+    width: 100%;
+    border-radius: 6px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+
+#fetchbtn{
+    background-color: hsl(0, 90%, 45%);
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#fetchbtn:hover{
+    background-color: hsl(0, 90%, 35%);
+    transform: scale(1.03);
+}
+
+
+#hint{
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+
+@media (max-width: 480px){
+    h2{
+        font-size: 20px;
+    }
+
+    #movieName,
+    #fetchbtn{
+        font-size: 14px;
+    }
+}
+
+
+@media (min-width: 481px) and (max-width: 768px){
+    .container{
+        max-width: 350px;
+    }
+}  
